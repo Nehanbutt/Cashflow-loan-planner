@@ -1,8 +1,8 @@
 # Cashflow Loan Planner — Desktop GUI
 
-A native desktop application that analyses whether a business can safely take
-on a new loan, and generates a polished multi-page PDF report with charts,
-colour-coded risk indicators, and a full monthly cashflow schedule.
+A desktop application, native to the platform, that performs an analysis on the ability
+of the business to borrow money and produces a professional PDF document including charts, 
+colour coded risk indicators, and a cash flow for the month.
 
 ---
 
